@@ -17,3 +17,5 @@ API Documentation - forthcoming.
 ## Custom Annotations
 1. [[List of Custom Annotations]]
 
+## Contribution
+1. [[How to Contribute to ColdDoc]]
