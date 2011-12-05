@@ -1,0 +1,1 @@
+ColdDoc is supported on ColdFusion 8+
