@@ -19,3 +19,6 @@
 
 ## Contribution
 1. [[How to Contribute to ColdDoc]]
+
+## Support
+Support can be found through the [Google Group](https://groups.google.com/forum/#!forum/colddoc-dev). Please post comments, questions and feedback there.
