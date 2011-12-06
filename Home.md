@@ -5,7 +5,7 @@
 1. [[Requirements]]
 
 ## ColdDoc API Documentation
-API Documentation - forthcoming.
+[API Documentation](http://markmandel.github.com/ColdDoc/docs/)
 
 ## Execution
 ### HTML API Strategy
