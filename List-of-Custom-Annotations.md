@@ -67,12 +67,12 @@ This annotation is used to specify what generic type is being used, which is par
 For example, if I have:
 
 ```cfm
-<cffunction name="getFooArray" access="private" returntype="array" output="false"\>
+<cffunction name="getFooArray" access="private" returntype="array" output="false">
  <cfreturn instance.foo />
 </cffunction>
 
 <cffunction name="setFooArray" access="private" returntype="void" output="false">
- <cfargument name="foo" type="array" required="true"\>
+ <cfargument name="foo" type="array" required="true"/>
  <cfset instance.foo = arguments.foo />
 </cffunction>
 ```
@@ -83,7 +83,7 @@ array/struct.
 Therefore the *generic* annotation can be used on the return type to show that we are using an array of *com.Foo* objects in this array. 
 
 ```cfm
-<cffunction name="getFooArray" access="private" returntype="array" colddoc:generic="com.Foo" output="false"\>
+<cffunction name="getFooArray" access="private" returntype="array" colddoc:generic="com.Foo" output="false">
  <cfreturn instance.foo />
 </cffunction>
 ```
