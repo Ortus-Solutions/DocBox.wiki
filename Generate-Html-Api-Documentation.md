@@ -2,7 +2,7 @@ When ColdDoc was first conceived, it's sole purpose was to general static HTML d
   
 ColdDoc now has a series of Documentation Template Strategies that can be used to generate a variety of documentation, including, but not limited to the original HTML Javadoc port.  
 
-This means that when using ColdDoc, you have to also instantiate the appropriate strategy that you want to use. This could be a strategy that comes bundled with ColdDoc, or possible a strategy of your own.  
+This means that when using ColdDoc, you have to also instantiate the appropriate strategy that you want to use. This could be a strategy that comes bundled with ColdDoc, or possibly a strategy of your own.  
   
 To generate documentation, first we instantiate Colddoc:  
 
