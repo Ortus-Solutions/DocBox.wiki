@@ -3,7 +3,7 @@
 ## Installation
 1. [[Installation Instructions]]
 
-## DocBox API Documentation
+## API Documentation
 [API Documentation](http://ortus-solutions.github.com/DocBox/docs/)
 
 ## Execution
