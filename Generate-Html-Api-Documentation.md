@@ -1,4 +1,4 @@
-The HTML API Strategy is used to create documentation based on [Javadoc](http://java.sun.com/j2se/javadoc/) for CFCs.  
+The HTML API Strategy is used to create documentation based on [Javadoc](http://java.sun.com/j2se/javadoc/) for CFCs.  It does not fully support all of JavaDoc's features, but hopefully we will soon.
 
 # Instantiate DocBox
 Begin by creating an instance of `DocBox` and using the `strategy` argument with a value of `docbox.strategy.api.HTMLAPIStrategy` or no `strategy` argument.  The default strategy is the HTML API strategy.
