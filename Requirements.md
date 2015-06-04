@@ -1,2 +1,0 @@
-- Lucee 4.5+
-- ColdFusion 10+
