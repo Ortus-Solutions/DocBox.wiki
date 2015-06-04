@@ -2,7 +2,6 @@
 
 ## Installation
 1. [[Installation Instructions]]
-1. [[Requirements]]
 
 ## DocBox API Documentation
 [API Documentation](http://ortus-solutions.github.com/DocBox/docs/)
