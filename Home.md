@@ -1,11 +1,11 @@
-# ColdDoc 1.0
+# DocBox
 
 ## Installation
 1. [[Installation Instructions]]
 1. [[Requirements]]
 
-## ColdDoc API Documentation
-[API Documentation](http://markmandel.github.com/ColdDoc/docs/)
+## DocBox API Documentation
+[API Documentation](http://ortus-solutions.github.com/DocBox/docs/)
 
 ## Execution
 ### HTML API Strategy
@@ -18,7 +18,7 @@
 1. [[List of Custom Annotations]]
 
 ## Contribution
-1. [[How to Contribute to ColdDoc]]
+1. [[How to Contribute]]
 
 ## Support
-Support can be found through the [Google Group](https://groups.google.com/forum/#!forum/colddoc-dev). Please post comments, questions and feedback there.
+Support can be found through the [Google Group](https://groups.google.com/a/ortussolutions.com/forum/#!forum/docbox). Please post comments, questions and feedback there.
