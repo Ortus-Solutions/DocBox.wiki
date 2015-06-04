@@ -1,1 +1,2 @@
-ColdDoc is supported on ColdFusion 8+
+- Lucee 4.5+
+- ColdFusion 10+
