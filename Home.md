@@ -1,6 +1,6 @@
-# DocBox
+# Introduction
 
-DocBox is a fork of the ColdDoc project originally created by Mark Mandel.  Documentation for DocBox can be found on the [GitHub Wiki][1] and in this Readme. The main Git repository and downloads can be found on [GitHub][2].  There is also a help forum located at https://groups.google.com/a/ortussolutions.com/forum/#!forum/docbox
+DocBox is a fork of the ColdDoc project originally created by Mark Mandel.  DocBox supports all the features ColdDoc once had and more.  DocBox supports the ability to create documentation from CFC metadata into not only HTML formats but also UML format.  The HTML docs are based on [Javadoc](http://java.sun.com/j2se/javadoc/) but for CFCs.
 
 ## Introduction
 1. [[Installation Instructions]]
