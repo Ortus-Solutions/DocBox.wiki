@@ -1,3 +1,9 @@
-ColdDoc needs to be installed in the web root of your ColdFusion application, or a mapping of colddoc needs to be set up for it.
+## SYSTEM REQUIREMENTS
+- Lucee 4.5+
+- ColdFusion 10+
 
-Generally speaking, on a development server, it is convenient to set up a mapping, as then it can be used on any project on your ColdFusion server.
+## CommandBox
+You can use DocBox as a standalone application or install it as a CommandBox command via CommandBox: `box install docbox`.  
+
+## Standalone CFML Application
+If you want to use DocBox for document generation in your CFML application, then just drop it into any location and create a `/docbox` mapping to it.
