@@ -1,30 +1,30 @@
-There are several optional annotations that can be put on ColdFusion Components, their functions and their arguments to help ColdDoc determine certain things that ColdFusion doesn’t natively describe.
+There are several optional annotations that can be put on ColdFusion Components, their functions and their arguments to help DocBox determine certain things that ColdFusion doesn’t natively describe.
 
 These are here to help aid in automating the documentation of your object model.
 
-## colddoc:abstract
+## doc_abstract
 
-This is an annotation that is placed on a ColdFusion Component declaration that tells ColdDoc that this CFC is deemed to be *abstract*, and therefore should be documented as such.
+This is an annotation that is placed on a ColdFusion Component declaration that tells DocBox that this CFC is deemed to be `abstract`, and therefore should be documented as such.
 
 You can set this in the following ways:
 Tag Syntax:
 
 ```cfm
-<cfcomponent colddoc:abstract="true">
+<cfcomponent doc_abstract="true">
 </cfcomponent>
 ```
 Script Syntax:
 
 ```cfs
 /**
- * @colddoc:abstract="true"
+ * @doc_abstract true
  */
 component { ... }
 ```
 
 ### Annotation Effects
 
-The following effects in documentation will occur when `colddoc:abstract="true"` on a CFC.
+The following effects in documentation will occur when `doc_abstract="true"` on a CFC.
 
 <table border="1" cellpadding="3" cellspacing="0" width="100%">
   <tbody>
@@ -58,7 +58,7 @@ The following effects in documentation will occur when `colddoc:abstract="true"`
     </tbody>
 </table>
 
-## colddoc:generic
+## doc_generic
 
 This is an annotation that can be placed on either a function or argument declaration.
 
@@ -80,26 +80,26 @@ For example, if I have:
 Then there is no way to determine what the type of object or value that is stored in that array, or if that is even important. It is useful to be able to specify this in generated documentation, as then future developers will know what objects are expected within that
 array/struct.
 
-Therefore the *generic* annotation can be used on the return type to show that we are using an array of *com.Foo* objects in this array. 
+Therefore the `generic` annotation can be used on the return type to show that we are using an array of `com.Foo` objects in this array. 
 
 ```cfm
-<cffunction name="getFooArray" access="private" returntype="array" colddoc:generic="com.Foo" output="false">
+<cffunction name="getFooArray" access="private" returntype="array" doc_generic="com.Foo" output="false">
  <cfreturn instance.foo />
 </cffunction>
 ```
 
-This tells ColdDoc that the return type is an array of objects of type `com.Foo`, and it can generate documentation based on this.
+This tells DocBox that the return type is an array of objects of type `com.Foo`, and it can generate documentation based on this.
 
-You can also list generic types, which is particularly useful for collections with key-value pairs. For example, if a struct argument uses a UUID as a key, and a string as the value, you could declare that as follows:
+You can also list generic types, which is particularly useful for collections with key-value pairs. For example, if a `struct` argument uses a UUID as a key, and a `string` as the value, you could declare that as follows:
 
 ```cfm
 <cffunction name="setMyStuct" access="private" returntype="void" output="false">
-   <cfargument name="myStruct" type="struct" required="true" colddoc:generic="uuid,string">
+   <cfargument name="myStruct" type="struct" required="true" doc_generic="uuid,string">
    <cfset instance.myStruct = arguments.myStruct />
 </cffunction>  
 ```
 
-It should be noted that the *generic* annotation can be applied to any function return type or argument declaration, so you can use it as you deem necessary.  
+It should be noted that the `generic` annotation can be applied to any function return type or argument declaration, so you can use it as you deem necessary.  
 
 ### Annotation Effects
 
