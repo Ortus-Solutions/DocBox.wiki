@@ -22,17 +22,18 @@ To get started, you need to download and install the Eclipe plugin UML2 Tools in
     
 Once that process is complete, the Eclipse UML2 Tools plugin should now be installed and working.  
 
-To get ColdDoc to generate the .uml file that UML2Tools needs, we use the strategy *colddoc.strategy.uml2tools.XMIStrategy*, which takes an *init()*
+To get DocBox to generate the `.uml` file that UML2Tools needs, we use the strategy `docbox.strategy.uml2tools.XMIStrategy`
   
 For example:  
 ```
-colddoc = createObject("component", "colddoc.ColdDoc").init();
-strategy = createObject("component", "colddoc.strategy.uml2tools.XMIStrategy").init(expandPath("./uml/colddoc.uml"));
-colddoc.setStrategy(strategy);
-colddoc.generate(expandPath("/colddoc"), "colddoc");
+docBox = new DocBox( 
+    strategy = "docbox.strategy.uml2tools.XMIStrategy",
+    properties = { projectFile = expandPath( "./uml/docbox.uml" ) }
+);
+docbox.generate( expandPath("/docbox"), "docbox" );
 ```
 
-This will generate the .uml (in this case *colddoc.uml*) file which we can then use.  
+This will generate the `.uml` (in this case `docbox.uml`) file which we can then use.  
   
 To view and edit the UML diagrams from here:  
 
