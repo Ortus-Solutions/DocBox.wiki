@@ -9,6 +9,9 @@ If you are interested in contributing code then just go ahead and fork this proj
 
 **Please note** – code contributions with accompanying unit tests will always be looked on much more favourably than those without.
 
+## Bugs + New Features
+Please submit them to our Jira instance: https://ortussolutions.atlassian.net/projects/DOCBOX
+
 ### Source Control
 DocBox follows the "[A successful Git branching model][1]" outlined by Vincent Driessen.
 
