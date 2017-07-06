@@ -2,8 +2,10 @@
 - Lucee 4.5+
 - ColdFusion 10+
 
-## CommandBox
-You can use DocBox as a standalone application or install it as a CommandBox command via CommandBox: `box install docbox`.  
+## Standalone Application
 
-## Standalone CFML Application
-If you want to use DocBox for document generation in your CFML application, then just drop it into any location and create a `/docbox` mapping to it.
+You can use DocBox as a standalone application by running `box install docbox --saveDev`.
+
+## CommandBox Command
+
+We also have a command module for CommandBox so you can generate documentation via the CLI.  Just run `box install commandbox-docbox` and the new `docbox` namespace will ge installed.  Just type `docbox help` to get a list of commands and how to generate docs via the CLI.
