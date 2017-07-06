@@ -16,6 +16,7 @@ docbox = new DocBox( properties={
     projectTitle = "My Docs",
     outputDir = expandPath( "/mydocs" )  
 } );
+```
 
 # Generate
 Now that you have an instance of DocBox configured with your strategy and its properties, just execute the `generate()` method with its appropriate arguments:
