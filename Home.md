@@ -14,10 +14,10 @@ If you have installed DocBox in CommandBox, then the command has all the help yo
 
 ## Execution
 
-To begin you will instantiate an instance of the `DocBox` generator class with a `strategy` and `properties` for the strategy.  The `strategy` argument is a string containing the path to the strategy you would like to use or an instance of a strategy object which should inherit from `docbox.strategy.AbstractTemplateStrategy`.  The `properties` argument is a struct of configuration data a strategy requires in order to function.  Please see the strategies below for further insight.
+To begin you will instantiate an instance of the `DocBox` generator class with a `strategy` and `properties` for the strategy.  The `strategy` argument is a string containing the path to the strategy you would like to use or an instance of a strategy object which should inherit from `docbox.strategy.AbstractTemplateStrategy`.  A strategy controls the output format of the documentation. For example, a custom strategy could be used to generate documentation in JSON format, or [APIBlueprint](https://apiblueprint.org) format. The `properties` argument is a struct of configuration data a strategy requires in order to function.  Please see the strategies below for further insight.
 
 ```js
-// signature
+// create with custom strategy found at class.path
 docbox = new DocBox( strategy="class.path", properties={} );
 
 // create with default strategy
@@ -27,7 +27,7 @@ docbox = new DocBox( properties = {
 });
 ```
 
-> **Note:** The default strategy is `docbox.strategy.api.HTMLAPIStrategy`, so you don't have to pass it
+> **Note:** If you don't specify a strategy, the default of `docbox.strategy.api.HTMLAPIStrategy` will be used.
 
 #### Generating Docs
 To generate the documentation you will then execute the `generate()` method on the **DocBox** object and pass in the following parameters:
@@ -43,7 +43,7 @@ docbox.generate( source="/my/path", mapping="coldbox" );
 
 // Source+mapping and exclusions
 docbox.generate(
-    source  = "#expandPath( '/docbox' )",
+    source  = "#expandPath( '/docbox' )#",
     mapping = "coldbox",
     excludes = "tests"
 );
