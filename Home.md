@@ -14,7 +14,15 @@ If you have installed DocBox in CommandBox, then the command has all the help yo
 
 ## Execution
 
-To begin you will instantiate an instance of the `DocBox` generator class with a `strategy` and `properties` for the strategy.  The `strategy` argument is a string containing the path to the strategy you would like to use or an instance of a strategy object which should inherit from `docbox.strategy.AbstractTemplateStrategy`.  A strategy controls the output format of the documentation. For example, a custom strategy could be used to generate documentation in JSON format, or [APIBlueprint](https://apiblueprint.org) format. The `properties` argument is a struct of configuration data a strategy requires in order to function.  Please see the strategies below for further insight.
+To begin you will instantiate an instance of the `DocBox` generator class with a `strategy` and `properties` for the strategy. 
+
+### Strategy
+
+The `strategy` argument is a string containing the path to the strategy you would like to use or an instance of a strategy object which should inherit from `docbox.strategy.AbstractTemplateStrategy`.  A strategy controls the output format of the documentation. For example, a custom strategy could be used to generate documentation in JSON, Markdown, or [APIBlueprint](https://apiblueprint.org) format.
+
+### Properties
+
+The `properties` argument is a struct of configuration data a strategy requires in order to function.  Please see the strategies below for further insight.
 
 ```js
 // create with custom strategy found at class.path
